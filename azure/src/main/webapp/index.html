@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nike Landing Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f5f5f5;
+      color: #111;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #111;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #e41e26;
+    }
+
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 50px 20px;
+      background: linear-gradient(to right, #ffffff, #f0f0f0);
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 300px;
+      max-width: 500px;
+      padding: 20px;
+    }
+
+    .hero-text h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+      color: #111;
+    }
+
+    .hero-text p {
+      font-size: 16px;
+      margin-bottom: 25px;
+      color: #555;
+    }
+
+    .hero-text button {
+      background: #e41e26;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .hero-text button:hover {
+      background: #c9151e;
+    }
+
+    .hero-img {
+      flex: 1;
+      min-width: 250px;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .hero-img img {
+      max-width: 400px;
+      width: 100%;
+      transition: transform 0.3s;
+    }
+
+    .hero-img img:hover {
+      transform: scale(1.05) rotate(-5deg);
+    }
+
+    .products {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .products h2 {
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #555;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .card .price {
+      font-size: 18px;
+      font-weight: bold;
+      color: #e41e26;
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    footer p {
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .hero-text h1 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">NIKE</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Just Do It.</h1>
+      <p>Step into the future of style and performance with Nike's latest sneaker collection. Lightweight. Bold. Unstoppable.</p>
+      <button>Shop Now</button>
+    </div>
+    <div class="hero-img">
+      <img src="https://i.ibb.co/1vksCJ2/nike-shoe.png" alt="Nike Shoe">
+    </div>
+  </section>
+
+  <section class="products">
+    <h2>🔥 Trending Products</h2>
+    <div class="product-grid">
+      <div class="card">
+        <img src="https://i.ibb.co/gdGLM1z/nike1.png" alt="Shoe 1">
+        <h3>Nike Air Max</h3>
+        <p>Comfort meets performance.</p>
+        <div class="price">$120</div>
+      </div>
+      <div class="card">
+        <img src="https://i.ibb.co/VVVTHK0/nike2.png" alt="Shoe 2">
+        <h3>Nike ZoomX</h3>
+        <p>Speed. Power. Style.</p>
+        <div class="price">$140</div>
+      </div>
+      <div class="card">
+        <img src="https://i.ibb.co/qCzN6qV/nike3.png" alt="Shoe 3">
+        <h3>Nike Revolution</h3>
+        <p>Run like never before.</p>
+        <div class="price">$110</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Nike. All rights reserved. | Dummy Landing Page</p>
+  </footer>
+</body>
+</html>
